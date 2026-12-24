@@ -1,96 +1,89 @@
 # Hi, I'm Victor Chukwuemeka 👋
- 
-**Security-Focused Engineer · Networking & Infrastructure · DevOps**
-**MSc Computer Networking & Cyber Security — London Metropolitan University**
- 
+
+**Infrastructure, Networking & Security Engineer | MSc Distinction | London**
+
+I keep networks and systems running, support the people who use them, and build security in from the start. Software is a skill I use to build and automate, not my job title.
+
 ---
- 
+
 - 🌍 Based in **London, UK**
-- 🛡️ Author of **[StackSentry](https://pypi.org/project/stacksentry/)** — an automated web application security assessment & AI-powered remediation tool (published on PyPI)
-- 🎓 MSc Computer Networking & Cyber Security at **London Metropolitan University**
-- 📡 Cisco **CCNA** Modules 1 & 2 complete — full certification exam in preparation
+- 🎓 **MSc Computer Networking & Cyber Security — Distinction**, London Metropolitan University (2026)
+- 🛡️ Author of **[StackSentry](https://pypi.org/project/stacksentry/)** — an automated web application security assessment tool, published on PyPI (my MSc dissertation, 85/100)
+- 📡 Studying for the **Cisco CCNA 200-301** — hands-on Packet Tracer labs in progress
 - 🏆 **UK Cyber Leaders Challenge 2026** — full marks for threat assessment & technical remediation (team: No Phishing Allowed)
-- 🐍 Strong in **Python, Flask/Django, Docker, Linux, Nginx, and infrastructure automation**
-- ☁️ Comfortable with **AWS (EC2, S3), Azure basics, and containerised deployments**
-- 🔐 Interested in **security testing, vulnerability management, SOC, network security, and DevOps**
-- 📫 Reach me: **onwuegbuchulemvic02@gmail.com** · [Portfolio](https://www.vickkykruzprogramming.dev)
- 
+- 🔐 Open to junior roles in **networking, infrastructure, IT support and security**
+- 📫 Reach me: **onwuegbuchulemvic02@gmail.com** · [Portfolio](https://vickkykruzprogramming.dev)
+
 ---
- 
+
+## What I do
+
+**Networking & Infrastructure** — Cisco switching and routing; VLANs, inter-VLAN routing, NAT and ACLs; wireless; site-to-site and remote-access VPN; firewall rules; Wireshark. Windows and Linux administration; Active Directory, DNS and DHCP.
+
+**IT Support & End-User Computing** — first to third-line support for 5,000+ users; ticketing in Jira; Windows imaging and device rollout; Microsoft 365, Teams and SharePoint.
+
+**Security** — vulnerability assessment with OWASP ZAP; CVSS 3.1; OWASP Top 10; access control; incident and disaster recovery procedures.
+
+---
+
 ## 🛡️ Featured Project — StackSentry
- 
-> **Automated web application security assessment, AI-powered remediation, and auto-fix.**
- 
+
+> **Automated web application security assessment with AI-powered remediation.**
+
 [![PyPI](https://img.shields.io/badge/pypi-v1.0.0-orange)](https://pypi.org/project/stacksentry/)
-[![Tests](https://img.shields.io/badge/tests-316%20passing-brightgreen)](https://github.com/stacksentry/stacksentry)
+[![Tests](https://img.shields.io/badge/tests-321%20passing-brightgreen)](https://github.com/vickkykruz/stacksentry)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://pypi.org/project/stacksentry/)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
- 
-StackSentry scans your full web application stack — Flask/Django app, Nginx/Apache, Docker containers, and Linux host — across **24+ security checks**, assigns a security grade (A–F), maps findings to **OWASP Top 10**, and generates AI-powered fix scripts that can be auto-applied via SSH or directly to your config files.
- 
+[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/vickkykruz/stacksentry/blob/main/LICENSE)
+
+StackSentry scans a full web application stack — Flask/Django app, Nginx/Apache, Docker containers, and Linux host — across **24+ security checks**, assigns a security grade (A–F), maps findings to the **OWASP Top 10**, and generates fix scripts that can be applied via SSH or directly to your config files.
+
 ```bash
 stacksentry --target https://your-app.com --mode full --patch --fix \
   --ssh-host your-server-ip --ssh-user root \
   --dockerfile ./Dockerfile --compose-file ./docker-compose.yml
 ```
- 
-**What it does in one command:**
+
+**In one command:**
 - Runs 24+ security checks across 4 layers (App → Web Server → Container → Host)
-- Generates a professional PDF report with OWASP Top 5 mapping & prioritised hardening plan
-- Creates AI-powered fix scripts tailored to your stack (Anthropic API integration)
-- Auto-applies fixes via SSH or directly to config files
+- Produces a PDF report with OWASP mapping and a prioritised Day 1 / Day 7 / Day 30 hardening plan
+- Generates tailored fix scripts (Anthropic API integration)
+- Applies fixes via SSH or directly to config files
 - Tracks security posture drift between scans
- 
+
 ---
- 
-## 🛠️ Tech Stack
- 
-**Security & Networking:**
-![Linux](https://skillicons.dev/icons?i=linux) ![Docker](https://skillicons.dev/icons?i=docker) ![Nginx](https://skillicons.dev/icons?i=nginx) ![AWS](https://skillicons.dev/icons?i=aws) ![Azure](https://skillicons.dev/icons?i=azure)
- 
-**Backend & Automation:**
-![Python](https://skillicons.dev/icons?i=python) ![Django](https://skillicons.dev/icons?i=django) ![Flask](https://skillicons.dev/icons?i=flask) ![NodeJS](https://skillicons.dev/icons?i=nodejs)
- 
-**Frontend:**
-![JS](https://skillicons.dev/icons?i=js) ![React](https://skillicons.dev/icons?i=react) ![Angular](https://skillicons.dev/icons?i=angular) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) ![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
- 
-**Databases & Tools:**
-![MySQL](https://skillicons.dev/icons?i=mysql) ![Postgres](https://skillicons.dev/icons?i=postgres) ![Firebase](https://skillicons.dev/icons?i=firebase) ![Git](https://skillicons.dev/icons?i=git)
- 
+
+## 🚀 Projects
+
+- **[StackSentry](https://pypi.org/project/stacksentry/)** — Automated web app security assessment, published on PyPI. OWASP Top 10 mapped, 321 passing tests. `Python · OWASP · Docker · SSH`
+
+- **DeployShield** *(in active development)* — Grades a live website A–F across its application, web server, container and host layers, and issues cryptographically signed (Ed25519) badges. Runs in production on my own Ubuntu VPS with Flask, React, PostgreSQL, Celery, Redis and systemd. `Flask · React · PostgreSQL · Nginx`
+
+- **[Vigilo](https://github.com/vickkykruz/vigilo)** — Detects and automatically blocks ARP spoofing (man-in-the-middle) attacks by inspecting Layer 2 traffic in real time. One-click installers for Windows and Linux. `Python · Scapy · Networking · React`
+
+- **[CCNA 200-301 Lab Practice](https://github.com/vickkykruz/CCNA-200-301-Lab-Practice)** — Hands-on Cisco Packet Tracer labs with configs and notes, built as I prepare for the exam. Growing towards VLANs, inter-VLAN routing, OSPF, NAT and ACLs. `Cisco · Packet Tracer · VLANs · OSPF`
+
+- **Production VPS** — I run my own Ubuntu server for [this site](https://vickkykruzprogramming.dev) and DeployShield: DNS, SSL, Nginx, Gunicorn, systemd, Redis and Celery. When a reboot took services down, I traced it to wiped `/run` socket directories and fixed it permanently with systemd `RuntimeDirectory`. `Linux · Nginx · systemd · Celery`
+
 ---
- 
-## 🚀 Other Projects
- 
-- **Learning Management System (LMS)** — Flask, SQLAlchemy, MySQL, Redis, Nginx
-  Production system for 300+ students and staff; 40% performance improvement via Redis caching; 99.9% uptime.
- 
-- **Secure Payment & Dues Collection Portal** — Python, JavaScript, SQL
-  Payment processing system for 200+ members; improved collection compliance by 60%; automated reconciliation.
- 
-- **Online Voting & Quiz Platform** — Python, JavaScript, SQL
-  Secure platform for 200+ members with zero security incidents; real-time results and full audit trails.
- 
-- **Database Optimisation & Query Analysis Tool** — Python, SQLAlchemy, SQL
-  Utility to analyse and optimise slow SQL queries; achieved 30% average response time reduction.
- 
+
+## 🛠️ Tech
+
+**Networking:** Cisco routing & switching · VLANs · TCP/IP · NAT · ACLs · VPN · Wireshark · Packet Tracer
+
+**Systems:** Windows & Windows Server · Linux (Ubuntu, systemd) · Active Directory · DNS · DHCP
+
+**Security:** OWASP ZAP · CVSS 3.1 · OWASP Top 10 · access control · incident response
+
+**Automation & code:**
+![Python](https://skillicons.dev/icons?i=python) ![Flask](https://skillicons.dev/icons?i=flask) ![React](https://skillicons.dev/icons?i=react) ![Postgres](https://skillicons.dev/icons?i=postgres) ![Docker](https://skillicons.dev/icons?i=docker) ![Linux](https://skillicons.dev/icons?i=linux) ![Nginx](https://skillicons.dev/icons?i=nginx) ![Git](https://skillicons.dev/icons?i=git)
+
 ---
- 
+
 ## 🏆 Competitions & Recognition
- 
+
 **UK Cyber Leaders Challenge 2026 — Scotland Regional Qualifiers**
-Competed as part of team *No Phishing Allowed* in a national critical-infrastructure cyber crisis exercise.
-Briefing note received **full marks** for clarity of threat assessment and technical remediation plan.
-Presented recommendations to a panel of industry judges.
- 
+Competed as part of team *No Phishing Allowed* in a national critical-infrastructure cyber crisis exercise. Briefing note received **full marks** for clarity of threat assessment and technical remediation plan, presented to a panel of industry judges.
+
 ---
- 
-## 📊 GitHub Stats
- 
-![Victor's GitHub stats](https://github-readme-stats.vercel.app/api?username=vickkykruz&count_private=true&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vickkykruz&layout=compact&langs_count=8&theme=radical)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vickkykruz&theme=dark&hide_border=true)
- 
----
- 
-*London, UK · Open to Junior roles in Security, Networking, DevOps & Infrastructure*
- 
+
+*London, UK · Open to junior roles in networking, infrastructure, IT support and security*
