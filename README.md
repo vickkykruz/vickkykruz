@@ -62,7 +62,7 @@ stacksentry --target https://your-app.com --mode full --patch --fix \
 
 - **[CCNA 200-301 Lab Practice](https://github.com/vickkykruz/CCNA-200-301-Lab-Practice)** — Hands-on Cisco Packet Tracer labs with configs and notes, built as I prepare for the exam. Growing towards VLANs, inter-VLAN routing, OSPF, NAT and ACLs. `Cisco · Packet Tracer · VLANs · OSPF`
 
-- **Production VPS** — I run my own Ubuntu server for [this site](https://vickkykruzprogramming.dev) and DeployShield: DNS, SSL, Nginx, Gunicorn, systemd, Redis and Celery. When a reboot took services down, I traced it to wiped `/run` socket directories and fixed it permanently with systemd `RuntimeDirectory`. `Linux · Nginx · systemd · Celery`
+- **Production VPS** — I run my own Ubuntu server for [this site](https://vickkykruzprogramming.dev) and DeployShield: DNS, SSL, Nginx, Gunicorn, systemd, Redis and Celery. After a Namecheap datacentre outage, services failed to come back because systemd had wiped the `/run` socket directories, so I fixed it permanently with  `RuntimeDirectory`. `Linux · Nginx · systemd · Celery`
 
 ---
 
